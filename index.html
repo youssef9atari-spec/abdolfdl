@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>منتجات أبو الفضل - الأعشاب والحجامة</title>
+<meta name="description" content="منتجات أبو الفضل - متجر متخصص في الأعشاب الطبية والعلاج الطبيعي والحجامة بإشراف خبير بخبرة تفوق 15 سنة.">
+<meta name="keywords" content="الأعشاب الطبية, الطب الطبيعي, الحجامة, علاج القولون, الطب البديل المغربي, منتجات طبيعية">
+
+<link rel="icon" type="image/png" href="favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root{
+  --green:#318113;
+  --cream:#f9f7f0;
+  --light:#f7f1e1;
+  --dark:#222;
+}
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Cairo',sans-serif}
+body{background:var(--light);color:var(--dark);overflow-x:hidden;padding-bottom:80px;}
+a{text-decoration:none;color:inherit}
+header{display:flex;justify-content:space-between;align-items:center;padding:15px 5%;background:var(--cream);box-shadow:0 2px 5px rgba(0,0,0,0.05);position:sticky;top:0;z-index:1000;}
+header .logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:var(--green);}
+nav a{margin:0 10px;font-weight:600;color:var(--dark);}
+nav a:hover{color:var(--green);}
+.btn-whatsapp{background:#25D366;color:white;padding:10px 18px;border-radius:8px;display:inline-flex;align-items:center;gap:8px;font-weight:600;transition:0.3s;}
+.btn-whatsapp:hover{background:#1da851;}
+
+/* hero */
+.hero{display:flex;align-items:center;justify-content:space-between;padding:60px 5%;flex-wrap:wrap;gap:30px;background:linear-gradient(rgba(255,255,255,0.85),rgba(255,255,255,0.95)),url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=1600&auto=format&fit=crop')center/cover no-repeat;}
+.hero-text{flex:1;min-width:280px;}
+.hero-text h1{font-size:42px;color:var(--green);}
+.hero-text p{margin:20px 0;color:#444;font-size:17px;line-height:1.8;}
+.hero-text .buttons{display:flex;gap:10px;flex-wrap:wrap;}
+.hero-text .buttons a{padding:12px 20px;border-radius:8px;font-weight:700;transition:0.3s;}
+.hero-text .btn1{background:var(--green);color:white;}
+.hero-text .btn1:hover{background:linear-gradient(90deg,#318113,#47a427);}
+.hero-text .btn2{background:white;border:2px solid var(--green);color:var(--green);}
+.hero-text .btn2:hover{background:var(--green);color:white;}
+.hero-img{flex:1;display:flex;justify-content:center;}
+.hero-img img{width:100%;max-width:400px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,0.1);}
+@media(max-width:768px){
+  .hero{flex-direction:column-reverse;text-align:center;}
+  .hero-text h1{font-size:30px;}
+}
+
+/* features */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;padding:60px 5%;background:var(--cream);}
+.feature{text-align:center;background:white;padding:25px;border-radius:12px;box-shadow:0 5px 20px rgba(0,0,0,0.05);transition:0.3s;}
+.feature:hover i{transform:scale(1.2) rotate(-5deg);}
+.feature i{font-size:30px;color:var(--green);margin-bottom:10px;transition:0.3s;}
+.feature h3{color:var(--green);margin:10px 0;}
+.feature p{color:#555;font-size:14px;}
+
+/* categories */
+.categories{text-align:center;padding:60px 5%;overflow:hidden;}
+.categories h2{font-size:28px;margin-bottom:30px;color:var(--green);}
+.cat-grid{
+  display:flex;
+  gap:20px;
+  overflow-x:auto;
+  scroll-snap-type:x mandatory;
+  padding-bottom:10px;
+  scrollbar-width:thin;
+}
+.cat{
+  flex:0 0 auto;
+  width:250px;
+  scroll-snap-align:start;
+  background:white;
+  border-radius:12px;
+  padding:20px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.05);
+  transition:0.3s;
+}
+.cat:hover{transform:translateY(-5px);}
+.cat i{font-size:35px;color:var(--green);margin-bottom:10px;transition:0.3s;}
+.cat:hover i{transform:scale(1.2);}
+.cat h4{color:var(--green);margin-bottom:5px;}
+.cat p{font-size:14px;color:#555;}
+.cat-grid::-webkit-scrollbar{height:6px;}
+.cat-grid::-webkit-scrollbar-thumb{background:var(--green);border-radius:3px;}
+
+/* about */
+.about{padding:60px 5%;display:flex;align-items:center;gap:30px;flex-wrap:wrap;background:var(--light);}
+.about-text{flex:1;}
+.about-text h2{color:var(--green);margin-bottom:15px;}
+.about-text p{color:#444;line-height:1.8;}
+.about-img{flex:1;text-align:center;animation:fadeIn 2s ease-in;}
+.about-img img{width:100%;max-width:350px;border-radius:12px;box-shadow:0 8px 25px rgba(0,0,0,0.08);}
+
+/* fade-in animation */
+@keyframes fadeIn {
+  from {opacity:0; transform:translateY(20px);}
+  to {opacity:1; transform:translateY(0);}
+}
+
+@media(max-width:768px){.about{flex-direction:column-reverse;text-align:center;}}
+
+/* social */
+.social{text-align:center;padding:40px 5%;background:var(--cream);}
+.social h3{color:var(--green);margin-bottom:20px;}
+.social a{display:inline-block;margin:0 10px;font-size:20px;color:white;width:45px;height:45px;border-radius:50%;line-height:45px;}
+.social a.fb{background:#1877F2;}
+.social a.ig{background:#E1306C;}
+.social a.tt{background:#000;}
+
+/* footer */
+footer{text-align:center;padding:20px;background:var(--green);color:white;font-size:14px;}
+
+/* floating whatsapp */
+.whatsapp-float{position:fixed;left:15px;bottom:15px;z-index:999;}
+.whatsapp-float a{background:#25D366;color:white;padding:12px 18px;border-radius:999px;display:flex;align-items:center;gap:8px;font-weight:700;box-shadow:0 5px 15px rgba(0,0,0,0.2);}
+.whatsapp-float a:hover{background:#1da851;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><i class="fa-solid fa-leaf"></i> منتجات أبو الفضل</div>
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#categories">المنتجات</a>
+    <a href="#about">عنّا</a>
+    <a href="#contact">اتصل بنا</a>
+  </nav>
+  <a href="https://wa.me/212717999624?text=السلام%20عليكم%20أرغب%20في%20معرفة%20المزيد%20عن%20منتجات%20أبو%20الفضل" class="btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> تواصل</a>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-text">
+    <h1>منتجات أبو الفضل</h1>
+    <p>متجر متخصص في الأعشاب الطبية والعلاجات الطبيعية والحجامة بإشراف خبير مغربي بخبرة تفوق 15 سنة.  
+       منتجات طبيعية لعلاج القولون، المفاصل، المناعة، والصحة العامة.</p>
+    <div class="buttons">
+      <a href="#categories" class="btn1"><i class="fa-solid fa-box"></i> تصفح المنتجات</a>
+      <a href="#about" class="btn2"><i class="fa-solid fa-user"></i> تعرّف علينا</a>
+    </div>
+  </div>
+  <div class="hero-img">
+    <img src="hijama.PNG" alt="منتجات الأعشاب الطبيعية">
+  </div>
+</section>
+
+<section class="features">
+  <div class="feature"><i class="fa-solid fa-seedling"></i><h3>منتجات طبيعية 100%</h3><p>مكونات عشبية نقية وآمنة من الطبيعة.</p></div>
+  <div class="feature"><i class="fa-solid fa-award"></i><h3>خبرة +15 سنة</h3><p>خبير أعشاب وحجامة معتمد بشهادات موثوقة.</p></div>
+  <div class="feature"><i class="fa-solid fa-heart"></i><h3>جودة مضمونة</h3><p>منتجات مختبرة وفعالة بإشراف مباشر.</p></div>
+</section>
+
+<section class="categories" id="categories">
+  <h2>فئات المنتجات</h2>
+  <div class="cat-grid">
+    <div class="cat"><i class="fa-solid fa-brain"></i><h4>الصحة النفسية والنوم</h4><p>أعشاب طبيعية تساعد على النوم العميق والهدوء.</p></div>
+    <div class="cat"><i class="fa-solid fa-poo-storm"></i><h4>القولون العصبي</h4><p>تنظيم القولون وراحة الجهاز الهضمي.</p></div>
+    <div class="cat"><i class="fa-solid fa-bone"></i><h4>المفاصل والعظام</h4><p>تقوية المفاصل وتخفيف الالتهابات.</p></div>
+    <div class="cat"><i class="fa-solid fa-heart-circle-plus"></i><h4>الصحة الجنسية</h4><p>مقويات طبيعية لتحسين الطاقة والأداء.</p></div>
+    <div class="cat"><i class="fa-solid fa-lungs"></i><h4>الجهاز التنفسي</h4><p>دعم الرئتين والتخلص من السعال والبلغم.</p></div>
+    <div class="cat"><i class="fa-solid fa-vial"></i><h4>الكبد والجهاز الهضمي</h4><p>تنظيف الكبد وتحسين الهضم بشكل طبيعي.</p></div>
+    <div class="cat"><i class="fa-solid fa-hand-holding-medical"></i><h4>الحجامة العلاجية</h4><p>جلسات علاجية آمنة ومضمونة بإشراف خبير.</p></div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="about-img">
+    <img src="abo_el_fadel_herbs.jpg" alt="الخبير أبو الفضل">
+  </div>
+  <div class="about-text">
+    <h2>عن منتجات أبو الفضل</h2>
+    <p>يُدير المتجر خبير مغربي متخصص في الأعشاب الطبية والحجامة العلاجية بخبرة تفوق 15 سنة.  
+       حائز على شهادات وتوصيات من كبار الشيوخ والأطباء الطبيعيين.  
+       نسعى لتقديم منتجات موثوقة تحافظ على صحة الجسم بطريقة طبيعية وآمنة.</p>
+  </div>
+</section>
+
+<section class="social" id="contact">
+  <h3>زورونا على</h3>
+  <a href="https://facebook.com" class="fb" target="_blank"><i class="fab fa-facebook-f"></i></a>
+  <a href="https://instagram.com" class="ig" target="_blank"><i class="fab fa-instagram"></i></a>
+  <a href="https://tiktok.com" class="tt" target="_blank"><i class="fab fa-tiktok"></i></a>
+  <p style="margin-top:20px;font-weight:600;color:#444;">العنوان: سوق السبت أولاد النمة - حي الياسمين، جهة بني ملال خنيفرة.</p>
+</section>
+
+<footer>© 2025 منتجات أبو الفضل - جميع الحقوق محفوظة</footer>
+
+<div class="whatsapp-float">
+  <a href="https://wa.me/212717999624?text=السلام%20عليكم%20أرغب%20في%20الاستفسار%20حول%20منتجات%20أبو%20الفضل" target="_blank">
+    <i class="fab fa-whatsapp"></i> تواصل معنا
+  </a>
+</div>
+
+</body>
+</html>
